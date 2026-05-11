@@ -1,0 +1,67 @@
+.equipe {
+  min-height: calc(100vh - 200px);
+  padding: 3rem 2rem;
+}
+
+.equipe-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.equipe-container h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 2.5rem;
+}
+
+.equipe .intro {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.membros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.membro-card {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.membro-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.membro-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.membro-card h3 {
+  margin: 1rem 0 0.5rem 0;
+  color: #333;
+}
+
+.membro-card p {
+  color: #667eea;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .equipe-container h1 {
+    font-size: 1.8rem;
+  }
+
+  .membros-grid {
+    grid-template-columns: 1fr;
+  }
+}

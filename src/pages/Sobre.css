@@ -1,0 +1,80 @@
+.sobre {
+  min-height: calc(100vh - 200px);
+  padding: 3rem 2rem;
+}
+
+.sobre-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sobre-container h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+}
+
+.descricao {
+  background: #f5f5f5;
+  padding: 2rem;
+  border-radius: 8px;
+  margin-bottom: 3rem;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.mvv {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.mvv-item {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.mvv-item h2 {
+  color: #667eea;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.mvv-item p {
+  line-height: 1.6;
+  color: #333;
+}
+
+.mvv-item ul {
+  list-style: none;
+  padding: 0;
+}
+
+.mvv-item li {
+  padding: 0.5rem 0;
+  color: #333;
+  border-bottom: 1px solid #eee;
+}
+
+.mvv-item li:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 768px) {
+  .sobre-container h1 {
+    font-size: 1.8rem;
+  }
+
+  .descricao {
+    font-size: 1rem;
+    text-align: left;
+  }
+
+  .mvv {
+    grid-template-columns: 1fr;
+  }
+}
