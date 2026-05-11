@@ -3,7 +3,7 @@
 }
 
 .hero {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #7de8d7 0%, #4dc9ad 100%);
   color: white;
   padding: 4rem 2rem;
   text-align: center;
@@ -23,7 +23,7 @@
   padding: 0.75rem 2rem;
   font-size: 1rem;
   background: white;
-  color: #667eea;
+  color: #000;
   border: none;
   border-radius: 4px;
   cursor: pointer;

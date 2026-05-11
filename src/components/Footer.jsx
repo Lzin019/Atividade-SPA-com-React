@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="footer-container">
-        <p>&copy; {anoAtual} TechPro - Soluções em Tecnologia. Todos os direitos reservados.</p>
+        <p>&copy; {anoAtual} Devers.Ds - Soluções em Tecnologia. Todos os direitos reservados.</p>
         <div className="footer-links">
           <a href="#privacy">Privacidade</a>
           <a href="#terms">Termos</a>

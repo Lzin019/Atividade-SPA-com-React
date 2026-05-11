@@ -4,18 +4,18 @@ export default function Equipe() {
   const membros = [
     {
       nome: 'Luiz',
-      cargo: 'CEO & Founder',
-      icon: '👨‍💼'
+      cargo: 'CEO & Developer',
+      icon: 'DEV'
     },
     {
       nome: 'Yasmin Crisóstomo',
       cargo: 'CTO & Dev Lead',
-      icon: '👩‍💻'
+      icon: 'DEV'
     },
     {
-      nome: 'Fernando ',
+      nome: 'Fernando Costa',
       cargo: 'Full Stack Developer',
-      icon: '👨‍💻'
+      icon: 'DEV'
     }
   ]
 

@@ -6,17 +6,17 @@ export default function Home() {
     {
       title: 'Desenvolvimento Web',
       description: 'Criamos sites modernos e responsivos com as melhores tecnologias',
-      icon: '🌐'
+      icon: 'Web'
     },
     {
       title: 'Aplicativos Mobile',
       description: 'Aplicativos nativos e híbridos para iOS e Android',
-      icon: '📱'
+      icon: 'Mobile'
     },
     {
       title: 'Consultoria Tech',
       description: 'Orientamos sua empresa na transformação digital',
-      icon: '🎯'
+      icon: 'Consultoria'
     }
   ]
 
@@ -24,15 +24,15 @@ export default function Home() {
     <div className="home">
       <section className="hero">
         <div className="hero-content">
-          <h1>Bem-vindo à TechPro</h1>
-          <p>Soluções em tecnologia para impulsionar seu negócio</p>
+          <h1>Bem-vindo à Devers.Ds</h1>
+          <p>Soluções digitais transparentes e modernas para sua empresa</p>
           <button className="cta-button">Conheça Nossos Serviços</button>
         </div>
       </section>
 
       <section className="destaques">
         <div className="destaques-container">
-          <h2>Por que escolher a TechPro?</h2>
+          <h2>Por que escolher a Devers.Ds?</h2>
           <div className="cards-grid">
             {destaques.map((item, index) => (
               <Card

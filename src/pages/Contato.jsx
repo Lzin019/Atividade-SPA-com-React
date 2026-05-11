@@ -32,7 +32,7 @@ export default function Contato() {
             <h2>Informações de Contato</h2>
             
             <div className="info-item">
-              <span className="icon">📍</span>
+              <span className="icon">🏠</span>
               <div>
                 <h3>Endereço</h3>
                 <p>Rua Tecnologia, 123 - Centro</p>
@@ -53,13 +53,13 @@ export default function Contato() {
               <span className="icon">✉️</span>
               <div>
                 <h3>Email</h3>
-                <p>contato@techpro.com.br</p>
-                <p>suporte@techpro.com.br</p>
+                <p>contato@devers.ds</p>
+                <p>suporte@devers.ds</p>
               </div>
             </div>
 
             <div className="info-item">
-              <span className="icon">⏰</span>
+              <span className="icon">⌚</span>
               <div>
                 <h3>Horário de Atendimento</h3>
                 <p>Segunda a Sexta: 08:00 - 18:00</p>

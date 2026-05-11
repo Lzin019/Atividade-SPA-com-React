@@ -6,7 +6,7 @@ export default function Header() {
     <header className="header">
       <div className="header-container">
         <Link to="/" className="logo">
-          💼 TechPro
+          Devers.Ds
         </Link>
         <nav className="nav">
           <Link to="/">Home</Link>

@@ -6,32 +6,32 @@ export default function Servicos() {
     {
       title: 'Desenvolvimento Web',
       description: 'Websites responsivos e aplicações web modernas com React, Vue ou Angular',
-      icon: '💻'
+      icon: 'Web'
     },
     {
       title: 'Desenvolvimento Mobile',
       description: 'Apps nativos e multiplataforma para iOS, Android e web',
-      icon: '📱'
+      icon: 'Mobile'
     },
     {
       title: 'E-commerce',
       description: 'Plataformas de vendas online com integração de pagamento e logística',
-      icon: '🛒'
+      icon: 'E-commerce'
     },
     {
       title: 'Consultoria Digital',
       description: 'Estratégia digital, transformação de processos e otimização de operações',
-      icon: '🎯'
+      icon: 'Consultoria'
     },
     {
       title: 'Manutenção e Suporte',
       description: 'Suporte técnico, atualizações e manutenção contínua de sistemas',
-      icon: '🔧'
+      icon: 'Suporte'
     },
     {
       title: 'Cloud Solutions',
       description: 'Implementação e gerenciamento de infraestrutura em nuvem',
-      icon: '☁️'
+      icon: 'Cloud'
     }
   ]
 

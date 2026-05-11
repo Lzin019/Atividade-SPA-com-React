@@ -1,5 +1,5 @@
 .footer {
-  background: #2c3e50;
+  background: #0f5b55;
   color: white;
   padding: 2rem;
   margin-top: 3rem;
@@ -22,7 +22,7 @@
 }
 
 .footer-links a {
-  color: #bdc3c7;
+  color: #cfeae6;
   text-decoration: none;
   transition: color 0.3s;
 }
